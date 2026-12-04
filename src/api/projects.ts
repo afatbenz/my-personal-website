@@ -150,6 +150,27 @@ export async function fetchProjects(): Promise<Project[]> {
           },
           {
             id: 9,
+            title: 'LyraaCare',
+            description: 'A connected healthcare platform for the elderly that links seniors with their family members and on-demand caregivers. Features a shared medical passport and an API integration that explains doctors’ notes and diagnoses in plain language for families.',
+            techStack: ['React', 'Node.js', 'Express.js', 'TypeScript', 'PostgreSQL', 'Mobile'],
+            thumbnail: 'https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+            images: [
+              'https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+              'https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+              'https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'
+            ],
+            features: [
+              'Connected care for elderly patients',
+              'Family app linking parents with relatives',
+              'On-demand caregiver requests',
+              'Shared medical passport',
+              'API integration explaining doctor notes & diagnoses'
+            ],
+            display: true,
+            demoUrl: '-'
+          },
+          {
+            id: 10,
             title: 'MyTelkomsel',
             description: 'Mobile operator customer portal and self-service application with advanced features for account management, billing, and service customization. The platform serves millions of users daily with real-time updates and seamless integration with backend services.',
             techStack: ['ReactJS', 'Node.js', 'Expressjs', 'Hapijs', 'MongoDB', 'Amazone EKS', 'Amazone S3', 'Amazone ECR', 'Amazone EFS', 'Jenkins', 'Kubernetes', 'Docker'],
@@ -171,7 +192,7 @@ export async function fetchProjects(): Promise<Project[]> {
             demoUrl: 'https://my.telkomsel.com'
           },
           {
-            id: 10,
+            id: 11,
             title: 'My Siloam',
             description: 'A centralized Omnichannel Healthcare Ecosystem for Siloam Hospitals nationwide, facilitating an End-to-End Patient Journey orchestration—ranging from Appointment Scheduling and Inpatient/Outpatient Admission to real-time Automated Notifications and Integrated Payment Gateway solutions.',
             techStack: ['Expressjs', 'TypeScript', 'AngularJS', 'Reactjs', '.NET', 'PostgreSQL', 'MS SQL', 'Docker'],
