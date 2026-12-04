@@ -3,6 +3,20 @@ import { Experience, Project, Skill } from '../types/types';
 export const experiences: Experience[] = [
   {
     id: 1,
+    role: 'Technical Lead',
+    company: 'Cyber Olympus',
+    location: 'Yogyakarta, Indonesia',
+    period: 'Nov 2026 – Present',
+    responsibilities: [
+      'Lead a cross-functional, multi-country engineering team spanning backend, frontend, and mobile to deliver high-impact products at scale',
+      'Partner closely with Product Owners and Business Analysts to translate business goals into robust, scalable system designs',
+      'Drive technical decision-making and own end-to-end product development—from architecture and planning through to release',
+      'Hardened core systems into stable, reliable, and secure platforms by implementing idempotency, cooldowns, and rate limiting—cutting infrastructure costs by 40%',
+      'Built a strong testing culture from the ground up, raising unit and integration test coverage from 0% to 99%'
+    ]
+  },
+  {
+    id: 2,
     role: 'Software Engineer',
     company: 'PT. Bithealth',
     location: 'Tangerang, Indonesia',
@@ -17,7 +31,7 @@ export const experiences: Experience[] = [
     ]
   },
   {
-    id: 2,
+    id: 3,
     role: 'Development Team Lead',
     company: 'PT. Phincon',
     location: 'Jakarta, Indonesia',
@@ -32,7 +46,7 @@ export const experiences: Experience[] = [
     ]
   },
   {
-    id: 3,
+    id: 4,
     role: 'Fullstack Developer',
     company: 'PT. Phincon',
     location: 'Jakarta, Indonesia',
@@ -45,7 +59,7 @@ export const experiences: Experience[] = [
     ]
   },
   {
-    id: 4,
+    id: 5,
     role: 'IT Developer',
     company: 'PT. Egogo Hub Indonesia',
     location: 'Jakarta, Indonesia',
